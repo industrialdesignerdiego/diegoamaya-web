@@ -24,7 +24,7 @@
 <meta property="og:image" content="https://www.diegoamaya.com.ar/images/og-diego-amaya.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Diego Amaya · Diseñar el presente. Investigar el futuro.">
+<meta property="og:image:alt" content="Diego Amaya · Diseño Industrial · Investigación y desarrollo">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#10243A">
 <!-- Vercel Web Analytics: se activa desde el panel de Vercel (Analytics → Enable) -->
@@ -40,7 +40,6 @@
   "name": "Diego Germán Amaya",
   "alternateName": "Diego Amaya",
   "url": "https://www.diegoamaya.com.ar/",
-  "image": "https://www.diegoamaya.com.ar/images/diego-amaya.jpg",
   "jobTitle": "Diseñador Industrial · MBA · Máster en IA · Doctorando en Diseño",
   "email": "mailto:amayadiegogerman@gmail.com",
   "telephone": "+54 9 351 613-9933",
@@ -171,7 +170,8 @@ section{position:relative}
 @keyframes enter{from{transform:translateY(14px);opacity:.25}to{transform:none;opacity:1}}
 
 /* ---------- Sobre mí ---------- */
-.about-grid{display:grid;grid-template-columns:4fr 8fr;gap:clamp(24px,4vw,64px);align-items:start}
+.about-grid{display:grid;grid-template-columns:minmax(140px,2fr) 10fr;gap:24px clamp(16px,3vw,40px)}
+.about-grid > *{grid-column:2}
 .portrait{aspect-ratio:4/5;border:1px dashed var(--mid);display:flex;flex-direction:column;justify-content:space-between;padding:14px;color:var(--mid-ink);background:repeating-linear-gradient(135deg,transparent 0 11px,rgba(119,129,139,.12) 11px 12px)}
 .portrait strong{font-family:var(--font-display);font-weight:500;color:var(--graphite);font-size:17px;line-height:1.3}
 .portrait-photo{margin:0;max-width:100%}
@@ -184,7 +184,7 @@ section{position:relative}
 .axis .n{color:var(--accent)}
 .axis h3{font-size:clamp(24px,2.6vw,34px);font-stretch:118%;font-weight:700;letter-spacing:.04em;color:var(--deep);margin:14px 0 10px}
 .axis p{color:var(--mid-ink);font-size:16px;max-width:30ch}
-@media (max-width:760px){.about-grid{grid-template-columns:1fr}.portrait{max-width:300px}.axes{grid-template-columns:1fr}.axis+.axis{padding-left:0;border-left:0;border-top:1px solid var(--rule)}}
+@media (max-width:760px){.about-grid{grid-template-columns:1fr}.about-grid > *{grid-column:1}.portrait{max-width:300px}.axes{grid-template-columns:1fr}.axis+.axis{padding-left:0;border-left:0;border-top:1px solid var(--rule)}}
 
 /* ---------- Investigación ---------- */
 .research-intro{display:grid;grid-template-columns:minmax(140px,2fr) 10fr;gap:24px clamp(16px,3vw,40px)}
@@ -414,7 +414,7 @@ dialog::backdrop{background:rgba(16,36,58,.55)}
       </div>
       <p class="hero-name enter d1">DIEGO AMAYA</p>
       <p class="hero-desc mono enter d1">Diseñador Industrial · MBA · Máster en IA · Doctorando en Diseño</p>
-      <h1 id="hero-title" class="enter d2"><span class="sr-only">Diego Amaya: </span>Diseñar el presente.<span class="l2"> Investigar el <em>futuro.</em></span></h1>
+      <h1 id="hero-title" class="enter d2"><span class="sr-only">Diego Amaya: </span>Diseño Industrial<span class="l2"> Investigación y <em>desarrollo</em></span></h1>
       <p class="hero-text enter d3">Diseñador industrial, MBA, máster en Inteligencia Artificial y doctorando en Diseño. Mi trabajo conecta el pensamiento proyectual, la investigación académica y las tecnologías emergentes para explorar nuevas formas de diseñar, producir e innovar.</p>
       <div class="hero-actions enter d4">
         <a class="btn btn-primary" href="#trayectoria">Conocer mi trayectoria <span class="arr" aria-hidden="true">→</span></a>
@@ -432,13 +432,6 @@ dialog::backdrop{background:rgba(16,36,58,.55)}
       <h2 class="sec-title" id="t-about">El diseño como punto de encuentro entre conocimiento, tecnología e industria.</h2>
     </div>
     <div class="about-grid">
-      <figure class="portrait-photo">
-        <picture>
-          <source type="image/webp" srcset="images/diego-amaya-400.webp 400w, images/diego-amaya.webp 800w" sizes="(max-width: 760px) 300px, 33vw">
-          <img src="images/diego-amaya.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Retrato de Diego Germán Amaya">
-        </picture>
-        <figcaption class="mono">Diego Germán Amaya · Tucumán</figcaption>
-      </figure>
       <div class="prose lede" id="aboutText"></div>
     </div>
     <div class="axes" id="axes"></div>
@@ -1026,13 +1019,12 @@ const STATIC_EN = [
   ['#nav a[href="#contacto"]', "Contact"],
   [".hero-meta span:nth-child(2)", "Industrial Design · Teaching · Research"],
   [".hero-desc", "Industrial Designer · MBA · MSc in AI · PhD Candidate in Design"],
-  ["#hero-title", '<span class="sr-only">Diego Amaya: </span>Design the present.<span class="l2"> Research the <em>future.</em></span>'],
+  ["#hero-title", '<span class="sr-only">Diego Amaya: </span>Industrial Design<span class="l2"> Research and <em>development</em></span>'],
   [".hero-text", "Industrial designer, MBA, Master's in Artificial Intelligence and PhD candidate in Design. My work connects design thinking, academic research and emerging technologies to explore new ways of designing, producing and innovating."],
   ['.hero-actions a[href="#trayectoria"]', 'Explore my career <span class="arr" aria-hidden="true">→</span>'],
   ['.hero-actions a[href="#investigacion"]', 'Explore my research <span class="arr" aria-hidden="true">→</span>'],
   ["#sobre-mi .sec-label span", "About"],
   ["#t-about", "Design as a meeting point for knowledge, technology and industry."],
-  [".portrait-photo figcaption", "Diego Germán Amaya · Tucumán, Argentina"],
   ["#investigacion .sec-label span", "Research"],
   ["#t-research", "Researching the transformations of design."],
   [".lines .lines-head span:first-child", "Research lines"],
@@ -1067,7 +1059,6 @@ const STATIC_ATTR_EN = [
   [".brand", "aria-label", "Diego Amaya, go to top"],
   [".menu-btn", "aria-label", "Open menu"],
   ["#nav", "aria-label", "Main"],
-  [".portrait-photo img", "alt", "Portrait of Diego Germán Amaya"],
   ["#filters", "aria-label", "Filter projects by category"],
   ["#projDialog .dlg-close", "aria-label", "Close project"],
   ["#contactDialog .dlg-close", "aria-label", "Close"],
