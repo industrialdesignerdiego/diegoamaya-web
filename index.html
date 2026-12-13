@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es-AR"><head>
-<script>window.__LANG="es";window.__ROOT="";window.__STATIC_ES=["Saltar al contenido", "Sobre mí", "Investigación", "Docencia", "Proyectos", "Trayectoria", "Contacto", "Diseño Industrial · Docencia · Investigación", "Diseñador Industrial · MBA · Máster en IA · Doctorando en Diseño", "<span class=\"sr-only\">Diego Amaya: </span>Diseño Industrial<span class=\"l2\"> Investigación y <em>desarrollo</em></span>", "Diseñador industrial, MBA, máster en Inteligencia Artificial y doctorando en Diseño. Mi trabajo conecta el pensamiento proyectual, la investigación académica y las tecnologías emergentes para explorar nuevas formas de diseñar, producir e innovar.", "Conocer mi trayectoria <span class=\"arr\" aria-hidden=\"true\">→</span>", "Explorar investigaciones <span class=\"arr\" aria-hidden=\"true\">→</span>", "Sobre mí", "El diseño como punto de encuentro entre conocimiento, tecnología e industria.", "Investigación", "Investigar las transformaciones del diseño.", "Líneas de investigación", "Docencia", "Enseñar diseño es formar nuevas maneras de pensar.", "Áreas de enseñanza", "Disertaciones y conferencias", "Diseño e innovación", "Del pensamiento proyectual a la materialización.", "Contacto", "¿Cómo preferís escribirme?", "Copiar email", "Trayectoria", "Una trayectoria entre el diseño, la industria y la academia.", "Participación institucional y sectorial", "Reconocimientos y publicaciones", "Diseño, conocimiento y reconocimiento.", "Distinciones y selecciones", "Producción académica y profesional", "Clasificada por tipo de fuente", "<i class=\"sw acad\"></i>Académica", "<i class=\"sw cat\"></i>Catálogos", "<i class=\"sw media\"></i>Medios", "Contacto", "Conectemos conocimiento, diseño y nuevas oportunidades.", "Escribime por WhatsApp o por correo. Respondo personalmente.", "Contactar <span class=\"arr\" aria-hidden=\"true\">→</span>", "© <span id=\"yr\">2026</span> Diego Germán Amaya · San Miguel de Tucumán"];window.__STATIC_ATTR_ES=["Diego Amaya, ir al inicio", "Abrir menú", "Principal", "Filtrar proyectos por categoría", "Cerrar ficha", "Cerrar", "Volver al inicio", "Idioma"];</script>
+<script>window.__LANG="es";window.__ROOT="";window.__STATIC_ES=["Saltar al contenido", "Sobre mí", "Investigación", "Docencia", "Proyectos", "Trayectoria", "Contacto", "Diseño Industrial · Docencia · Investigación", "Diseñador Industrial · MBA · Máster en IA · Doctorando en Diseño", "<span class=\"sr-only\">Diego Amaya: </span>Diseño Industrial<span class=\"l2\"> Investigación y <em>desarrollo</em></span>", "Diseñador industrial, MBA, máster en Inteligencia Artificial y doctorando en Diseño. Mi trabajo conecta el pensamiento proyectual, la investigación académica y las tecnologías emergentes para explorar nuevas formas de diseñar, producir e innovar.", "Conocer mi trayectoria <span class=\"arr\" aria-hidden=\"true\">→</span>", "Explorar investigaciones <span class=\"arr\" aria-hidden=\"true\">→</span>", "Sobre mí", "Diego Germán Amaya · Tucumán", "El diseño como punto de encuentro entre conocimiento, tecnología e industria.", "Investigación", "Investigar las transformaciones del diseño.", "Líneas de investigación", "Docencia", "Enseñar diseño es formar nuevas maneras de pensar.", "Áreas de enseñanza", "Disertaciones y conferencias", "Diseño e innovación", "Del pensamiento proyectual a la materialización.", "Contacto", "¿Cómo preferís escribirme?", "Copiar email", "Trayectoria", "Una trayectoria entre el diseño, la industria y la academia.", "Participación institucional y sectorial", "Reconocimientos y publicaciones", "Diseño, conocimiento y reconocimiento.", "Distinciones y selecciones", "Producción académica y profesional", "Clasificada por tipo de fuente", "<i class=\"sw acad\"></i>Académica", "<i class=\"sw cat\"></i>Catálogos", "<i class=\"sw media\"></i>Medios", "Contacto", "Conectemos conocimiento, diseño y nuevas oportunidades.", "Escribime por WhatsApp o por correo. Respondo personalmente.", "Contactar <span class=\"arr\" aria-hidden=\"true\">→</span>", "© <span id=\"yr\">2026</span> Diego Germán Amaya · San Miguel de Tucumán"];window.__STATIC_ATTR_ES=["Diego Amaya, ir al inicio", "Retrato de Diego Germán Amaya en su estudio", "Abrir menú", "Principal", "Filtrar proyectos por categoría", "Cerrar ficha", "Cerrar", "Volver al inicio", "Idioma"];</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diego Amaya | Diseño Industrial, Docencia e Investigación</title>
@@ -40,6 +40,7 @@
   "name": "Diego Germán Amaya",
   "alternateName": "Diego Amaya",
   "url": "https://www.diegoamaya.com.ar/",
+  "image": "https://www.diegoamaya.com.ar/images/diego-amaya.jpg",
   "jobTitle": "Diseñador Industrial · MBA · Máster en IA · Doctorando en Diseño",
   "email": "mailto:amayadiegogerman@gmail.com",
   "telephone": "+54 9 351 613-9933",
@@ -170,12 +171,11 @@ section{position:relative}
 @keyframes enter{from{transform:translateY(14px);opacity:.25}to{transform:none;opacity:1}}
 
 /* ---------- Sobre mí ---------- */
-.about-grid{display:grid;grid-template-columns:minmax(140px,2fr) 10fr;gap:24px clamp(16px,3vw,40px)}
-.about-grid > *{grid-column:2}
+.about-grid{display:grid;grid-template-columns:4fr 8fr;gap:clamp(24px,4vw,64px);align-items:start}
 .portrait{aspect-ratio:4/5;border:1px dashed var(--mid);display:flex;flex-direction:column;justify-content:space-between;padding:14px;color:var(--mid-ink);background:repeating-linear-gradient(135deg,transparent 0 11px,rgba(119,129,139,.12) 11px 12px)}
 .portrait strong{font-family:var(--font-display);font-weight:500;color:var(--graphite);font-size:17px;line-height:1.3}
 .portrait-photo{margin:0;max-width:100%}
-.portrait-photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;filter:saturate(.82);border:1px solid var(--rule)}
+.portrait-photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--rule)}
 .portrait-photo figcaption{margin-top:10px;color:var(--mid-ink)}
 @media (max-width:760px){.portrait-photo{max-width:300px}}
 .axes{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--graphite)}
@@ -184,7 +184,7 @@ section{position:relative}
 .axis .n{color:var(--accent)}
 .axis h3{font-size:clamp(24px,2.6vw,34px);font-stretch:118%;font-weight:700;letter-spacing:.04em;color:var(--deep);margin:14px 0 10px}
 .axis p{color:var(--mid-ink);font-size:16px;max-width:30ch}
-@media (max-width:760px){.about-grid{grid-template-columns:1fr}.about-grid > *{grid-column:1}.portrait{max-width:300px}.axes{grid-template-columns:1fr}.axis+.axis{padding-left:0;border-left:0;border-top:1px solid var(--rule)}}
+@media (max-width:760px){.about-grid{grid-template-columns:1fr}.portrait{max-width:300px}.axes{grid-template-columns:1fr}.axis+.axis{padding-left:0;border-left:0;border-top:1px solid var(--rule)}}
 
 /* ---------- Investigación ---------- */
 .research-intro{display:grid;grid-template-columns:minmax(140px,2fr) 10fr;gap:24px clamp(16px,3vw,40px)}
@@ -432,6 +432,13 @@ dialog::backdrop{background:rgba(16,36,58,.55)}
       <h2 class="sec-title" id="t-about">El diseño como punto de encuentro entre conocimiento, tecnología e industria.</h2>
     </div>
     <div class="about-grid">
+      <figure class="portrait-photo">
+        <picture>
+          <source type="image/webp" srcset="images/diego-amaya-400.webp 400w, images/diego-amaya.webp 800w" sizes="(max-width: 760px) 300px, 33vw">
+          <img src="images/diego-amaya.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Retrato de Diego Germán Amaya en su estudio">
+        </picture>
+        <figcaption class="mono">Diego Germán Amaya · Tucumán</figcaption>
+      </figure>
       <div class="prose lede" id="aboutText"><p>Soy diseñador industrial, Magíster en Administración de Empresas, máster en Inteligencia Artificial y doctorando en Diseño por la Universidad de Palermo.</p><p>Mi trayectoria profesional y académica se desarrolla en la intersección entre el diseño industrial, la innovación tecnológica, la educación superior y los procesos de transformación productiva.</p><p>Durante más de 15 años he trabajado en el desarrollo de productos, la gestión de proyectos industriales y la incorporación de herramientas digitales a los procesos de diseño y fabricación.</p><p>Mi experiencia profesional me permitió comprender el diseño desde una perspectiva integral, articulando creatividad, conocimiento técnico, gestión empresarial y competitividad.</p><p>En paralelo, mi actividad docente y mi formación doctoral consolidaron un interés particular por la producción de conocimiento, la enseñanza del diseño y las transformaciones asociadas a las tecnologías de Industria 4.0.</p><p>Actualmente, mis intereses se concentran en el diseño industrial, la fabricación aditiva, la simulación computacional, la inteligencia artificial y los procesos de transformación digital.</p></div>
     </div>
     <div class="axes" id="axes"><div class="axis"><span class="mono n">E-01</span><h3>DISEÑO</h3><p>Desarrollo de productos y soluciones industriales.</p></div><div class="axis"><span class="mono n">E-02</span><h3>DOCENCIA</h3><p>Formación académica y transferencia de conocimientos.</p></div><div class="axis"><span class="mono n">E-03</span><h3>INVESTIGACIÓN</h3><p>Estudio de la innovación y la transformación tecnológica.</p></div></div>
@@ -1185,6 +1192,7 @@ const STATIC_EN = [
   ['.hero-actions a[href="#trayectoria"]', 'Explore my career <span class="arr" aria-hidden="true">→</span>'],
   ['.hero-actions a[href="#investigacion"]', 'Explore my research <span class="arr" aria-hidden="true">→</span>'],
   ["#sobre-mi .sec-label span", "About"],
+  [".portrait-photo figcaption", "Diego Germán Amaya · Tucumán, Argentina"],
   ["#t-about", "Design as a meeting point for knowledge, technology and industry."],
   ["#investigacion .sec-label span", "Research"],
   ["#t-research", "Researching the transformations of design."],
@@ -1218,6 +1226,7 @@ const STATIC_EN = [
 /* Atributos: [selector, atributo, inglés] */
 const STATIC_ATTR_EN = [
   [".brand", "aria-label", "Diego Amaya, go to top"],
+  [".portrait-photo img", "alt", "Portrait of Diego Germán Amaya in his studio"],
   [".menu-btn", "aria-label", "Open menu"],
   ["#nav", "aria-label", "Main"],
   ["#filters", "aria-label", "Filter projects by category"],
